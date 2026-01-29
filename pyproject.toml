@@ -1,0 +1,12 @@
+[project]
+name = "yolo-world-sample"
+version = "0.1.0"
+description = "A simple Python sample demonstrating zero-shot object detection using YOLOv8-World."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python>=4.13.0.90",
+    "ruff>=0.14.14",
+    "ultralytics>=8.4.8",
+]
+license = { text = "MIT" }
